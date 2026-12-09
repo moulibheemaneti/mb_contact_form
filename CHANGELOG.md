@@ -4,6 +4,13 @@
 
 ## Current release
 
+## [1.3.4](https://github.com/moulibheemaneti/mb_contact_form/compare/mb_contact_form-v1.3.3...mb_contact_form-v1.3.4) (2026-12-09)
+
+
+### Miscellaneous
+
+* **deps:** upgrade flutter to 3.50.2 and all packages ([#25](https://github.com/moulibheemaneti/mb_contact_form/issues/25)) ([bd4db7b](https://github.com/moulibheemaneti/mb_contact_form/commit/bd4db7b1fe34ab4b99ef540f0f4b2df1e4b37673))
+
 ## [1.3.3](https://github.com/moulibheemaneti/mb_contact_form/compare/mb_contact_form-v1.3.2...mb_contact_form-v1.3.3) (2026-11-12)
 
 
